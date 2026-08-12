@@ -1,4 +1,4 @@
-const dotenv= require("dotenv")
+ require("dotenv").config();
 const  request = require ("request")
 const express =require ("express")
 const path= require("path")
